@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="simpleHospitalJWT.DataAccess/simpleHospitalJWT.DataAccess.csproj" />
+  <Project Path="simpleHospitalJWT.Interface/simpleHospitalJWT.Interface.csproj" />
+  <Project Path="simpleHospitalJWT.Managers/simpleHospitalJWT.Managers.csproj" />
+  <Project Path="simpleHospitalJWT.Models/simpleHospitalJWT.Models.csproj" />
+  <Project Path="simpleHospitalJWT.Services/simpleHospitalJWT.Services.csproj" />
+  <Project Path="simpleHospitalJWT/simpleHospitalJWT.csproj" />
+</Solution>
